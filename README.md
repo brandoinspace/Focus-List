@@ -3,7 +3,7 @@
 A todo app to help you get work done by blocking chosen apps until your list is complete.
 
 ```
-   Copyright 2025 Brando Higgins
+   Copyright 2025-2026 Brando Higgins
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
