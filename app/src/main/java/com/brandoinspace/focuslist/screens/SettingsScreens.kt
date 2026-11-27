@@ -195,28 +195,6 @@ fun MainSettingsScreen(
                         textAlign = TextAlign.Center
                     )
                 }
-                item {
-                    var img = R.drawable.support_me_on_kofi_dark
-                    if (isSystemInDarkTheme()) {
-                        img = R.drawable.support_me_on_kofi_beige
-                    }
-                    val uriHandler = LocalUriHandler.current
-                    Box(
-                        contentAlignment = Alignment.Center,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(top = 8.dp)
-                    ) {
-                        Image(
-                            painter = painterResource(id = img),
-                            "Support me on Kofi!",
-                            modifier = Modifier
-                                .clickable {
-                                    uriHandler.openUri("https://ko-fi.com/brandoh")
-                                }
-                        )
-                    }
-                }
             }
         }
     )
