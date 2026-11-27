@@ -107,14 +107,6 @@ class TasksViewModel @Inject constructor(private val tasksRepository: TasksRepos
         tasksRepository.updateWidget()
     }
 
-    suspend fun markAllTasksIncomplete() {
-        val updated: List<TaskEntity> = tasks.value.tasks.map {
-            it.copy(completed = false)
-        }
-        tasksRepository.updateAllTasks(updated)
-        tasksRepository.updateWidget()
-    }
-
     companion object {
         private const val TIMEOUT_MILLIS = 5_000L
     }

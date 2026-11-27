@@ -221,6 +221,7 @@ class BlockingService : AccessibilityService(), LifecycleOwner, SavedStateRegist
                 val cal = Calendar.getInstance()
                 cal.set(Calendar.HOUR_OF_DAY, 0)
                 cal.set(Calendar.MINUTE, 0)
+                // TODO: figure out why alarm does not fire if all tasks are completed
                 val intent = Intent(this, NewDayReceiver::class.java)
                 val pendingIntent = PendingIntent.getBroadcast(
                     this, alarmCode, intent,
